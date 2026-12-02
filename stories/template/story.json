@@ -3,7 +3,7 @@
   "id": "jack-phone-story",
   "title": "失踪第15天",
   "description": "陈思罕主用手机",
-  "revision": 45,
+  "revision": 46,
   "phone": {
     "owner": "陈思罕",
     "date": "2026-11-25",
@@ -31,7 +31,8 @@
     { "id": "yangbowen", "name": "杨博文", "phone": "13400000000", "bio": "备注：博文" },
     { "id": "zhanghanrui", "name": "张函瑞", "phone": "13600000000", "bio": "备注：Henry" },
     { "id": "zhangguiyuan", "name": "张桂源", "phone": "13500000000", "bio": "备注：龙哥" },
-    { "id": "wanglujie", "name": "王橹杰", "phone": "13300000000", "bio": "备注：lulu" }
+    { "id": "wanglujie", "name": "王橹杰", "phone": "13300000000", "bio": "备注：lulu" },
+    { "id": "system", "name": "系统", "phone": "", "bio": "" }
   ],
   "chats": [
     {
@@ -176,7 +177,7 @@
       {
         "id": "ig_1",
         "title": "zhanghanrui",
-        "body": "11.08 酒吧，某人又老了一岁。🍻 #hbd",
+        "body": "11.08 酒吧，某人又老了一岁。🍻 #生日局",
         "meta": { "likes": "32", "time": "2周前" }
       },
       {
