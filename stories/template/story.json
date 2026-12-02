@@ -3,7 +3,7 @@
   "id": "jack-phone-story",
   "title": "失踪第15天",
   "description": "陈思罕主用手机",
-  "revision": 44,
+  "revision": 45,
   "phone": {
     "owner": "陈思罕",
     "date": "2026-11-25",
@@ -38,7 +38,7 @@
       "id": "chat_group_8",
       "app": "wechat",
       "title": "酒(8)",
-      "participants": ["owner", "chenjunming", "zuoqihan", "chenyiheng", "yangbowen", "zhanghanrui", "zhangguiyuan", "wanglujie"],
+      "participants": ["owner", "chenjunming", "zuoqihan", "chenyiheng", "yangbowen", "zhanghanrui", "zhangguiyuan", "wanglujie", "system"],
       "messages": [
         { "id": "sys_g1", "body": "——— 10月15日 22:00 ———", "senderId": "system" },
         { "id": "g1", "body": "今晚nectar，卡座我订好了。", "senderId": "zhangguiyuan" },
@@ -69,7 +69,7 @@
       "id": "chat_jimi",
       "app": "wechat",
       "title": "吉米",
-      "participants": ["owner", "chenjunming"],
+      "participants": ["owner", "chenjunming", "system"],
       "messages": [
         { "id": "sys_m1", "body": "——— 10月20日 19:30 ———", "senderId": "system" },
         { "id": "m1", "body": "今天数学笔记借我抄一下。", "senderId": "owner" },
@@ -91,7 +91,7 @@
       "id": "chat_qiange",
       "app": "wechat",
       "title": "奇",
-      "participants": ["owner", "zuoqihan"],
+      "participants": ["owner", "zuoqihan", "system"],
       "messages": [
         { "id": "sys_q1", "body": "——— 10月18日 20:00 ———", "senderId": "system" },
         { "id": "m10", "body": "你们高二的物理难吗？", "senderId": "owner" },
@@ -110,7 +110,7 @@
       "id": "chat_bowen",
       "app": "wechat",
       "title": "博文",
-      "participants": ["owner", "yangbowen"],
+      "participants": ["owner", "yangbowen", "system"],
       "messages": [
         { "id": "sys_b1", "body": "——— 11月16日 18:00 ———", "senderId": "system" },
         { "id": "m16", "body": "博文哥，左奇函失踪那天，你看到他在哪了吗？", "senderId": "owner" },
@@ -123,7 +123,7 @@
       "id": "chat_lulu",
       "app": "wechat",
       "title": "lulu",
-      "participants": ["owner", "wanglujie"],
+      "participants": ["owner", "wanglujie", "system"],
       "messages": [
         { "id": "sys_l1", "body": "——— 11月20日 02:00 ———", "senderId": "system" },
         { "id": "m20", "body": "lulu，你那天在酒吧拍的照片，最近删除里还有吗？", "senderId": "owner" },
@@ -137,7 +137,7 @@
       "id": "chat_hengge",
       "app": "wechat",
       "title": "Jo",
-      "participants": ["owner", "chenyiheng"],
+      "participants": ["owner", "chenyiheng", "system"],
       "messages": [
         { "id": "sys_h1", "body": "——— 11月18日 20:00 ———", "senderId": "system" },
         { "id": "m25", "body": "左奇函真的没联系你吗", "senderId": "owner" },
@@ -150,7 +150,7 @@
       "id": "chat_henry",
       "app": "wechat",
       "title": "Henry",
-      "participants": ["owner", "zhanghanrui"],
+      "participants": ["owner", "zhanghanrui", "system"],
       "messages": [
         { "id": "sys_hr1", "body": "——— 11月22日 14:00 ———", "senderId": "system" },
         { "id": "m29", "body": "函瑞，你画室钥匙是不是在艺术楼", "senderId": "owner" },
@@ -176,7 +176,7 @@
       {
         "id": "ig_1",
         "title": "zhanghanrui",
-        "body": "11.08 酒吧，某人又老了一岁。🍻 #生日局",
+        "body": "11.08 酒吧，某人又老了一岁。🍻 #hbd",
         "meta": { "likes": "32", "time": "2周前" }
       },
       {
